@@ -39,7 +39,7 @@ Descarga e instala Fabric para Minecraft 1.19.2 utilizando la versión correspon
 
 ### 3. Instalar los mods
 
-1. Descarga los archivos `.jar` de los mods del proyecto.
+1. Descarga los archivos `.jar` de los mods del proyecto. (descargando el archivo .zip en el boton verde que dice code o codigo)
 2. Copia todos los archivos dentro de la carpeta `mods`.
 3. No descomprimas los archivos `.jar`.
 4. Abre Minecraft utilizando el perfil de Fabric 1.19.2.
