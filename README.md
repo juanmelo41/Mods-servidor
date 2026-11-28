@@ -1,20 +1,8 @@
-# EL ÚLTIMO TERRY
-
-## Historia
-
-El apocalipsis zombi ha acabado con gran parte de la humanidad. Tras escapar de una situación mortal, el jugador encuentra refugio en la casa del Último Terry.
-
-Sin embargo, la tranquilidad no durará mucho. Los zombis se aproximan y la casa podría convertirse en el escenario de la última batalla por sobrevivir.
-
-**Prepárate, consigue recursos y sobrevive.**
-
----
-
-## Información del proyecto
+# Información del proyecto
 
 - **Minecraft:** Java Edition 1.19.2
 - **Mod Loader:** Fabric 0.20.1
-- **Género:** Supervivencia / Apocalipsis zombi
+- **Género:** Supervivencia
 - **Dificultad:** Dificil - sin regeneración
 
 ---
